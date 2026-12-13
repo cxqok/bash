@@ -1,6 +1,6 @@
-learn 
-rm *
-grep 
-pipe |
+learn =
+rm *,
+grep ,
+pipe |,
 hide files .
 
